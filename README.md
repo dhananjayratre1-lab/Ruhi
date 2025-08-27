@@ -1,0 +1,2 @@
+# Ruhi
+Education is wealth 
